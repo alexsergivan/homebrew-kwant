@@ -1,8 +1,8 @@
 class Kwnt < Formula
   desc "Self-hosted team of AI bots with handoffs, approvals and routines"
   homepage "https://kwant.si"
-  url "https://github.com/alexsergivan/kwant/archive/refs/tags/mac-v0.12.40.tar.gz"
-  sha256 "c92e9d12341f9d6f576052a86da3a2205eacdf3264437f0b9b1446ae91f7295d"
+  url "https://github.com/alexsergivan/kwant/archive/refs/tags/mac-v0.12.41.tar.gz"
+  sha256 "85e2fd1fd9299c8b46f7f027cee3e98f0698e4ff338f794450a0f2abe074904d"
   license "AGPL-3.0-only"
   head "https://github.com/alexsergivan/kwant.git", branch: "main"
 
